@@ -1,5 +1,3 @@
-package sqa.lab;
-
 public class ShiftCipher {
 	
 	static final int num_char = 26;    //number of elements in the set (all characters in the set)
